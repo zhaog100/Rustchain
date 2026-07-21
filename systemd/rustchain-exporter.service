@@ -1,0 +1,22 @@
+[Unit]
+Description=RustChain Prometheus Exporter
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=prometheus
+Group=prometheus
+WorkingDirectory=/opt/rustchain-prometheus-exporter
+ExecStart=/usr/bin/python3 /opt/rustchain-prometheus-exporter/exporter.py \
+    --node-url https://node.rustchain.org \
+    --port 9100 \
+    --scrape-interval 30
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=rustchain-exporter
+
+[Install]
+WantedBy=multi-user.target
