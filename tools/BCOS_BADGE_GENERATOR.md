@@ -81,7 +81,7 @@ Response:
   "success": true,
   "cert_id": "BCOS-12345678",
   "svg": "<svg>...</svg>",
-  "markdown": "[![BCOS L1 Certified](...)](...)",
+  "markdown": "[![BCOS L1 Certified](https://github.com/Scottcjn/Rustchain/blob/main/tools/bcos-badge-generator/README.md)](https://github.com/Scottcjn/Rustchain/blob/main/tools/bcos-badge-generator/README.md)",
   "html": "<a href=\"...\"><img src=\"...\" alt=\"...\"></a>",
   "verification_url": "https://rustchain.org/bcos/verify/BCOS-12345678"
 }

@@ -284,9 +284,9 @@ VINTAGE_PROFILES = {
 - Block time adjusted for slower hardware
 
 ## Evidence
-- [Photo](./evidence/photo.jpg)
-- [Screenshot](./evidence/screenshot.png)
-- [Attestation Log](./evidence/attestation.log)
+- ~~[Photo](./evidence/photo.jpg)~~ _(evidence directory not yet created)_
+- ~~[Screenshot](./evidence/screenshot.png)~~ _(evidence directory not yet created)_
+- ~~[Attestation Log](./evidence/attestation.log)~~ _(evidence directory not yet created)_
 
 ## Wallet
 RTC1VintagePentiumIIWallet123456789

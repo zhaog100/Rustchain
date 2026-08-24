@@ -6,7 +6,7 @@
 > Elyan Labs hardware, or any asset described here — coverage is an honesty check on
 > the reference rate, the way book-value-per-share is an honesty check on a stock
 > price, not a redemption guarantee. Markets for RTC are **thin** (see the wRTC
-> liquidity caveat in the [README](../README.md#tokenomics)). Every input below is
+> liquidity caveat in the [README](https://github.com/Scottcjn/Rustchain/blob/main/README.md#tokenomics)). Every input below is
 > dated, sourced, and re-computable by you.
 
 **Analysis date:** 2026-06-11. Live counterparts of several figures regenerate at
